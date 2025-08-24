@@ -1,0 +1,60 @@
+# ===================== #
+# Insight Repo Specific #
+# ===================== #
+Assets/Mirror/
+Assets/Mirror/.meta
+Assets/Mirror.meta
+Builds/
+Build/
+BuildMaster/
+BuildServeur/
+Server.exe
+
+# =============== #
+# Unity generated #
+# =============== #
+Source/Temp/
+Source/Library/
+
+# ===================================== #
+# Project specific #
+# ===================================== #
+Database.sqlite
+Database/
+
+# ===================================== #
+# Visual Studio / MonoDevelop / Rider   #
+# ===================================== #
+ExportedObj/
+obj/
+*.svd
+*.userprefs
+/*.csproj
+Source/Assembly-CSharp.csproj
+Source/Assembly-CSharp-Editor.csproj
+Source/Assembly-CSharp-firstpass.csproj
+Source/Source.sln
+*.pidb
+*.suo
+/*.sln
+*.user
+*.unityproj
+*.booproj
+Output/
+bin/
+.vs/
+.idea/
+Mirror/packages
+.mfractor
+
+.vscode/
+
+# Unity generated
+Library
+Temp
+UnityPackageManager
+CodeCoverage
+Logs
+Obj
+*.mdb
+*.mdb.meta

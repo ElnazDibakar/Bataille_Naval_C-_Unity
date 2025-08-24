@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2e4f65ea3ec285f46b4358ae4b8eabad
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - highlight: {instanceID: 0}
+  - prefabCroix: {fileID: 6799282331779526440, guid: 9f74b44137be83c4fba718c49576677c, type: 3}
+  - prefabCercle: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
